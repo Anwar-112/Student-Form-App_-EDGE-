@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Information Management System</h1>
+
+    <div class="nav">
+      <button onclick="showPage('add')">Add Student</button>
+      <button onclick="showPage('list')">View Student</button>
+    </div>
+
+    <!-- Add Page -->
+    <div id="add-page" class="page">
+      <h2>New Student Add</h2>
+      <form id="student-form">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="number" id="student_id" placeholder="Student ID" required>
+        <input type="text" id="email" placeholder="Email" required>
+        <input type="text" id="phone" placeholder="Phone" required>
+        <input type="text" id="course" placeholder="Course" required>
+        <button type="submit">Add Student</button>
+      </form>
+    </div>
+
+    <!-- List Page -->
+    <div id="list-page" class="page active">
+      <h2>Student List</h2>
+      <div id="Storage-Key"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
